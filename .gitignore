@@ -1,0 +1,14 @@
+# Scan images and generated outputs
+images/
+output/
+outputs/
+venv/
+
+# Local database, workbooks, and env secrets
+*.db
+*.sqlite
+*.sqlite3
+*.xlsx
+.env
+__pycache__/
+*.pyc

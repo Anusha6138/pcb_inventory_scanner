@@ -1,0 +1,11 @@
+paddleocr==2.7.3
+paddlepaddle==2.6.2
+opencv-python
+Pillow
+numpy<2
+google-genai
+python-dotenv
+pydantic
+pillow
+PySide6
+PyQt6
